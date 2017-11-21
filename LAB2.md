@@ -1,5 +1,5 @@
 
-a mobile application with the good UI/UX.
+A mobile application with the good UI/UX.
 1.Use the features such as login, signup and social login that you built for the first lab and add the features given in the following steps to it. 
 ![](https://github.com/arcnb/Mobile-app-Delevolpment/blob/master/Lab%20Assignment-2/Documentation/img00.jpg)
 
