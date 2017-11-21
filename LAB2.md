@@ -4,9 +4,9 @@ a mobile application with the good UI/UX.
 ![](https://github.com/arcnb/Mobile-app-Delevolpment/blob/master/Lab%20Assignment-2/Documentation/img00.jpg)
 
 2.The layouts and views used have variation from one activity to another. Make sure to use Linear, Relative layouts as well as list and grid views appropriately
-https://github.com/arcnb/Mobile-app-Delevolpment/blob/master/Lab%20Assignment-2/Documentation/img01.jpg
+![](https://github.com/arcnb/Mobile-app-Delevolpment/blob/master/Lab%20Assignment-2/Documentation/img01.jpg)
 
-https://github.com/arcnb/Mobile-app-Delevolpment/blob/master/Lab%20Assignment-2/Documentation/img02.jpg
+![](https://github.com/arcnb/Mobile-app-Delevolpment/blob/master/Lab%20Assignment-2/Documentation/img02.jpg)
 
 3.Dedicated an activity to display the latest news on a given topic using Guardian API
 
